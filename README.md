@@ -11,7 +11,7 @@ This repository showcases deployed analytics dashboards, machine learning models
 ### NYC DOT & School Bus Data Warehouse
 Built an end-to-end data warehouse combining 1.5M+ NYC 311 transportation requests with 460K school bus delay reports to analyze how street conditions and bus delays relate across the five boroughs.
 
-**Tools:** BigQuery, dbt, SQL, Python, Google Cloud Functions, Looker Studio  
+**Tools:** BigQuery, dbt, SQL, Python, Google Cloud Functions, Data Studio  
 **Skills:** Dimensional Modeling (Kimball), ELT Pipelines, Data Quality, Business Intelligence  
 
 📁 **View Project:**  
